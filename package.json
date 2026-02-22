@@ -1,0 +1,10 @@
+{
+  "name": "upper-cli",
+  "version": "0.1.0",
+  "description": "Case converter CLI",
+  "bin": { "upper": "./upper.js" },
+  "main": "upper.js",
+  "keywords": ["case", "upper", "lower", "cli"],
+  "author": "Eric Anderson 🦞",
+  "license": "MIT"
+}
